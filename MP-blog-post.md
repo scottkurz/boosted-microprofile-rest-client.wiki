@@ -101,8 +101,7 @@ From: https://github.com/awisniew90/boosted-microprofile-rest-client
 </project>
 ```
 
-# How does this fit in with the MicroProfile Starter?
-https://start.microprofile.io/
+# How does this fit in with the [MicroProfile Starter](https://start.microprofile.io/)
 
 Boost is designed to complement the MP Starter.  The Boost idea suggests a different way to generate the Maven pom.xml, while leveraging the rest of the project creation function provided by the MicroProfile Starter.
 
