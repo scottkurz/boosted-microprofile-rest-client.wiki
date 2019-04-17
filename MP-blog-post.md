@@ -112,8 +112,7 @@ An implementation of MicroProfile Starter incorporating Boost would generate the
 Check out the recording of our [live demo](https://www.youtube.com/watch?v=prqlxgtiPfQ&t=2170) at the recent (Apr. 16th) MicroProfile Hangout where we deploy a MicroProfile application to each of Open Liberty and Tom EE:
 
 
-And to visit our (very much under-development) GitHub project page, start at:
-https://github.com/OpenLiberty/boost/tree/master/boost-maven
+And to visit our (very much under-development) GitHub project page, start [here](https://github.com/OpenLiberty/boost/tree/master/boost-maven).
 
 
 
