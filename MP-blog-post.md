@@ -15,93 +15,90 @@ Selection of a target runtime (MicroProfile implementation) can be expressed via
 # Example
 From: https://github.com/awisniew90/boosted-microprofile-rest-client
 ```
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
-	http://maven.apache.org/xsd/maven-4.0.0.xsd">
-
-	
-	<dependencyManagement>
-		<dependencies>
-			<dependency>
-				<groupId>boost.boosters</groupId>
-				<artifactId>mp20-bom</artifactId>
-				<version>0.1.3-SNAPSHOT</version>
-				<scope>import</scope>
-				<type>pom</type>
-			</dependency>
-		</dependencies>
-	</dependencyManagement>
-	
-	<dependencies>
-		<!-- Boosters -->
-		<dependency>
-			<groupId>boost.boosters</groupId>
-			<artifactId>mpConfig</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>boost.boosters</groupId>
-			<artifactId>mpRestClient</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>boost.boosters</groupId>
-			<artifactId>jaxrs</artifactId>
-		</dependency>
+<project ... >
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>boost.boosters</groupId>
+                <artifactId>mp20-bom</artifactId>
+                <version>0.1.3-SNAPSHOT</version>
+                <scope>import</scope>
+                <type>pom</type>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+    
+    <dependencies>
+        <!-- Boosters -->
+        <dependency>
+            <groupId>boost.boosters</groupId>
+            <artifactId>mpConfig</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>boost.boosters</groupId>
+            <artifactId>mpRestClient</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>boost.boosters</groupId>
+            <artifactId>jaxrs</artifactId>
+        </dependency>
                  ....
-		<dependency>
-			<groupId>boost.boosters</groupId>
-			<artifactId>jpa</artifactId>
-		</dependency>
+        <dependency>
+            <groupId>boost.boosters</groupId>
+            <artifactId>jpa</artifactId>
+        </dependency>
 
         <!-- Database -->
-		<dependency>
-    		        <groupId>org.apache.derby</groupId>
-    		        <artifactId>derby</artifactId>
-    		        <version>10.14.2.0</version>
-    		        <scope>provided</scope>
-		</dependency>
-		
-		<!--  Switch databases by switching dependencies
-		<dependency>
-			<groupId>mysql</groupId>
-			<artifactId>mysql-connector-java</artifactId>
-			<version>8.0.15</version>
-			<scope>provided</scope>
-		</dependency>
-		-->
-		
-		<!-- Runtime -->
-		<dependency>
-			<groupId>boost.runtimes</groupId>
-			<artifactId>openliberty</artifactId>
-                         <!--  Switch runtimes by switching artifacts
-			<artifactId>tomee</artifactId>
-                          -->
-		</dependency>
+        <dependency>
+            <groupId>org.apache.derby</groupId>
+            <artifactId>derby</artifactId>
+            <version>10.14.2.0</version>
+            <scope>provided</scope>
+        </dependency>
+        
+        <!--  Switch databases by switching dependencies
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.15</version>
+            <scope>provided</scope>
+        </dependency>
+        -->
+        
+        <!-- Runtime -->
+        <dependency>
+            <groupId>boost.runtimes</groupId>
+            <artifactId>openliberty</artifactId>
+        </dependency>
 
-	</dependencies>
+        <!--  Switch runtime by switching dependencies
+        <dependency>
+            <groupId>boost.runtimes</groupId>
+            <artifactId>tomee</artifactId>
+        </dependency>
+         -->
+    </dependencies>
 
-	<build>
-		<plugins>
-			<!-- Boost plugin -->
-			<plugin>
-				<groupId>boost</groupId>
-				<artifactId>boost-maven-plugin</artifactId>
-				<version>0.1.3-SNAPSHOT</version>
-				<executions>
-					<execution>
-						<goals>
-							<goal>package</goal>
-						</goals>
-					</execution>
-				</executions>
-			</plugin>
-		</plugins>
-	</build>
-
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>boost</groupId>
+                <artifactId>boost-maven-plugin</artifactId>
+                <version>0.1.3-SNAPSHOT</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>package</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
 </project>
 ```
 
-# How does this fit in with the [MicroProfile Starter](https://start.microprofile.io/)
+# How does this fit in with the [MicroProfile Starter](https://start.microprofile.io/)?
 
 Boost is designed to complement the MP Starter.  The Boost idea suggests a different way to generate the Maven pom.xml, while leveraging the rest of the project creation function provided by the MicroProfile Starter.
 
