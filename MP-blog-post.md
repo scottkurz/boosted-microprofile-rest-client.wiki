@@ -38,7 +38,7 @@ A simple set of Boost-defined dependencies ("boosters") add MicroProfile technol
 ```
 ## Target runtime via simple dependency
 
-Selection of a target runtime (MicroProfile implementation) can be expressed via a simple Maven dependency, as can an auto-configured application database.  
+Selection of a target runtime (MicroProfile implementation) can be expressed via a simple Maven dependency.
 
 ```
         <!-- Runtime -->
@@ -57,7 +57,7 @@ Selection of a target runtime (MicroProfile implementation) can be expressed via
 
 ## Target database via simple dependency
 
-Likewise, an auto-configured application database can be added to the project via Maven dependency
+Likewise, an auto-configured application database can be added to the project via adding a supported JDBC driver Maven dependency:
 
 ```
         <!-- Database -->
