@@ -6,7 +6,7 @@ The "Boost" vision abstracts away from the end-user developer the details of ins
 
 ## Boosters
 
-A simple set of Boost-defined dependencies ("boosters") add MicroProfile technologies to the app.  Because they are important to many MicroProfile applications we include boosters for Java EE (in the future, Jakarta EE) technologies as well.
+A simple set of Boost-defined dependencies ("boosters") add MicroProfile technologies to the app.  Because they are useful to many MicroProfile applications we include boosters for Java EE (in the future, Jakarta EE) technologies as well.
 ```
     <dependencyManagement>
         <dependencies>
